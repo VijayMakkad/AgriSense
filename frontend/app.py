@@ -5,11 +5,15 @@ from datetime import datetime
 import plotly.graph_objects as go
 import plotly.express as px
 from io import BytesIO
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
 
 # ======================== CONFIGURATION ========================
 
 API_URL = "http://localhost:5001/predict"
-OPENWEATHER_API_KEY = "YOUR_API_KEY_HERE"  # Get from openweathermap.org
+OPENWEATHER_API_KEY = os.getenv("OPENWEATHER_API_KEY", "YOUR_API_KEY_HERE")  # Get from .env or openweathermap.org
 st.set_page_config(page_title="🌾 AgriXboost", layout="wide")
 
 # ======================== UTILITY FUNCTIONS ========================

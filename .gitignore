@@ -13,6 +13,7 @@ __pycache__/
 .venv/
 venv/
 .env/
+.env
 .envrc
 
 # Pip / build artifacts
